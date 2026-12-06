@@ -77,3 +77,48 @@ h3 { font-size: 1.25rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Static product previews */
+.product-figure { margin: 0; min-width: 0; }
+.product-figure figcaption { margin-top: .55rem; color: var(--muted); font-size: .85rem; }
+.product-screen { overflow: hidden; background: #f1f5fa; color: #16283b; border: 1px solid #bacbdc; border-radius: .9rem; }
+.screen-top { display: flex; align-items: center; gap: .45rem; padding: .65rem .8rem; background: #172e4e; color: #fff; font-size: .8rem; font-weight: 750; }
+.screen-dot { width: .65rem; height: .65rem; flex: 0 0 auto; border-radius: .22rem; background: #a9dbff; }
+.screen-role { margin-inline-start: auto; color: #cee5fc; }
+.dashboard-content { padding: clamp(.7rem, 2.1vw, 1.35rem); }
+.screen-caption { margin-bottom: .7rem; font-weight: 800; }
+.screen-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+.screen-stats div, .screen-panel { background: #fff; border: 1px solid #d9e3ef; border-radius: .55rem; padding: .55rem; }
+.screen-stats span, .screen-stats strong { display: block; }
+.screen-stats span { font-size: .73rem; line-height: 1.3; }
+.screen-stats strong { font-size: clamp(1.1rem, 2.6vw, 1.65rem); }
+.screen-panel { margin-top: .6rem; font-size: .79rem; }
+.screen-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem .6rem; padding-block: .4rem; border-bottom: 1px solid #e2eaf3; }
+.screen-row:last-child { border: 0; }
+.screen-status { background: #dcf4e9; color: #17553a; border-radius: .35rem; padding: .05rem .35rem; font-size: .71rem; font-weight: 650; }
+.screen-status.blue { color: #1b4779; background: #e4effb; }
+.screen-status.amber { color: #754b12; background: #fff0d6; }
+.preview-reports { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 1.5rem 3rem; margin-top: 1.5rem; }
+.preview-reports h3 { margin-bottom: .65rem; }
+.screen-chart { list-style: none; margin: 0; padding: .5rem; font-size: .77rem; background: #fff; border-radius: .55rem; }
+.screen-chart li { display: grid; grid-template-columns: 4rem 1fr 2rem; align-items: center; gap: .5rem; padding: .25rem; }
+.screen-track { height: .48rem; background: #e4edf7; border-radius: 1rem; }
+.screen-track span { display: block; width: var(--bar); height: 100%; background: #356ec0; border-radius: inherit; }
+.login-heading { margin-top: 2rem; }
+.login-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.login-content { width: min(100%, 19rem); margin-inline: auto; padding: 1rem; }
+.login-content > strong { font-size: 1.1rem; }
+.login-content p { margin-bottom: .8rem; font-size: .8rem; }
+.mock-field, .mock-button { border-radius: .35rem; padding: .34rem .55rem; margin-top: .4rem; font-size: .8rem; }
+.mock-field { border: 1px solid #bacbdc; background: #fff; }
+.mock-button { background: #245894; color: #fff; text-align: center; font-weight: 720; margin-top: .65rem; }
+.staff .screen-top, .staff .mock-button { background: #155f59; }
+.management .screen-top, .management .mock-button { background: #493676; }
+.workflow-example { margin-top: 1.3rem; max-width: 36rem; }
+@media (max-width: 760px) {
+  .preview-reports { grid-template-columns: 1fr; }
+  .nav { flex-wrap: wrap; }
+}
+@media (max-width: 570px) {
+  .login-grid { grid-template-columns: 1fr; }
+}
